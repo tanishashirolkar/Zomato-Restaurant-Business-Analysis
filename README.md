@@ -28,6 +28,24 @@ The objective is to transform raw restaurant data into meaningful business insig
 | VS Code | Project documentation and file management |
 | GitHub | Project version control and portfolio |
 
+
+##  Database Schema
+
+The project uses a relational database in MySQL, connected to Power BI for data modelling and visualization.
+
+The data model contains five tables:
+
+- **restaurants** – Stores restaurant details.
+- **locations** – Stores unique restaurant locations.
+- **restaurant_types** – Stores restaurant category information.
+- **restaurant_type_mapping** – Connects restaurants with their categories.
+- **restaurant_ratings** – Stores restaurant ratings and customer votes.
+
+The tables are connected using relationships based on their common IDs.
+
+![Zomato Database Schema](./screenshots/database_schema.png)
+
+
 ## 4. Dataset Description
 
 The project uses Zomato restaurant data from Bangalore.
