@@ -95,6 +95,43 @@ Key SQL concepts used include:
 - COUNT DISTINCT
 - Data filtering and sorting
 
+## SQL Business Analysis
+
+The project includes three modules of SQL-based business analysis:
+
+- **Module 1 – Restaurant Performance Analysis:** Restaurant distribution, ratings, customer votes and location-wise performance.
+- **Module 2 – Restaurant Market & Business Operations:** Category popularity, category diversity and customer engagement across locations.
+- **Module 3 – Business Insights & Recommendations:** Identification of high-performing restaurants, underperforming restaurants and locations requiring improvement.
+
+### Key SQL Analysis Results
+
+#### 1. Location Analysis
+![Location Analysis](screenshots/SQL_Analysis/sql_location_analysis.png)
+
+#### 2. Restaurant Rating Distribution
+![Rating Analysis](screenshots/SQL_Analysis/sql_rating_analysis.png)
+
+#### 3. Restaurant Category Analysis
+![Category Analysis](screenshots/SQL_Analysis/sql_category_analysis.png)
+
+#### 4. Restaurant Category Diversity
+![Category Diversity](screenshots/SQL_Analysis/sql_category_diversity.png)
+
+#### 5. Customer Votes by Location
+![Customer Votes](screenshots/SQL_Analysis/sql_customer_votes.png)
+
+#### 6. Business Improvement Opportunities
+![Business Improvement](screenshots/SQL_Analysis/sql_business_improvement.png)
+
+#### 7. Top-Rated Restaurants
+![Top Restaurants](screenshots/SQL_Analysis/sql_top_restaurants.png)
+
+#### 8. Underperforming Restaurants
+![Underperforming Restaurants](screenshots/SQL_Analysis/sql_underperforming_restaurants.png)
+
+#### 9. Overall Location Performance
+![Location Performance](screenshots/SQL_Analysis/sql_location_performance.png)
+
 ### Step 4: Power BI Dashboard
 
 Connected the MySQL database to Power BI and imported the main analytical tables.
