@@ -213,16 +213,47 @@ The following SQL concepts were used:
 - String functions such as TRIM() and LOWER()
 - LIMIT
 
-## 10.3 Key Business Findings
+## Key Business Findings
 
-Based on the SQL analysis:
+The SQL analysis of Zomato Bangalore restaurant data revealed the following insights:
 
-- Indiranagar had 444 restaurants in one location-wise comparison.
-- Lavelle Road recorded the highest average rating of 4.07 among the displayed locations.
+### 1. Restaurant Distribution
+- Whitefield had the highest number of restaurants, with 886.
+- Electronic City, BTM and HSR were also among the locations with a large restaurant presence.
+- Restaurant distribution varied significantly across Bangalore locations.
+
+### 2. Restaurant Ratings
+- Lavelle Road recorded an average rating of 4.07 among the displayed locations.
+- Sankey Road followed with an average rating of 4.04.
+- The majority of restaurants fell into the average rating category (3.0–3.9).
+
+### 3. Restaurant Category Analysis
+- Quick Bites was the most common category, with 5,458 restaurants.
+- Casual Dining was the second most common category, with 2,602 restaurants.
+- Microbreweries recorded the highest average category rating of 4.39 in the category rating analysis.
+
+### 4. Customer Engagement
+- Byg Brewski Brewing Company received 16,832 customer votes.
+- Toit received 14,956 votes.
+- Truffles received 14,726 votes.
+- Customer votes varied considerably across restaurants.
+
+### 5. Restaurant Performance
 - Indiranagar had 188 highly rated restaurants in the location performance analysis.
-- Quick Bites was the most common restaurant category, followed by Casual Dining.
-- Customer votes varied considerably across restaurants and locations.
-- Restaurant ratings and restaurant counts showed that a larger restaurant market does not necessarily mean higher average ratings.
+- Lavelle Road recorded 35 highly rated restaurants in the same comparison.
+- Some locations had a comparatively lower average rating and could benefit from improvements in customer experience.
+
+## Business Recommendations
+
+Based on the analysis, the following recommendations were identified:
+
+- **Improve customer experience:** Restaurants in lower-rated locations should focus on service quality and customer satisfaction.
+- **Study successful restaurants:** Highly rated restaurants can provide useful examples of customer experience and business performance.
+- **Understand market demand:** Popular categories such as Quick Bites and Casual Dining represent important segments of the restaurant market.
+- **Evaluate expansion opportunities:** Restaurant distribution and category diversity can help businesses understand competition across locations.
+- **Monitor customer engagement:** Ratings and votes can help restaurants understand customer feedback and engagement.
+
+*Note: These findings are based on the available Zomato Bangalore dataset and the SQL analysis performed in this project.*
 
 ## 10.4 Business Recommendations
 
